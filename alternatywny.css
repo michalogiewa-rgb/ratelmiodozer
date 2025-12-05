@@ -1,0 +1,32 @@
+ body {
+    font-family: Arial, sans-serif;
+    background: #b3a0a0;
+    color: #222;
+    padding: 10px;
+}
+
+h1 {
+    color: #006699;
+}
+
+h2 {
+    color: #00994d;
+}
+
+.highlight {
+    background: rgb(0, 255, 42);
+}
+
+.img {
+    display: block;
+    max-width: 70%;
+    margin: 10px auto;
+}
+
+ul, ol {
+    margin-left: 20px;
+}
+
+a {
+    color: #0055aa;
+}

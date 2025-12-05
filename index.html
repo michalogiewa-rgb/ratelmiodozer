@@ -1,0 +1,86 @@
+ <!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Ratel Miodożerny</title>
+    <link rel="stylesheet" href="alternatywny.css">
+</head>
+<body>
+
+<h1>Ratel Miodożerny</h1>
+
+<h2 id="info">Ogólne informacje</h2>
+<p>
+Ratel, czyli <strong>miodożer</strong>, to odważny mały ssak. Żyje głównie w Afryce Subsaharyjskiej, 
+ale można go spotkać też w Azji. <span class="highlight">Jest bardzo nieustraszony.</span>
+</p>
+<p><em>Ma grube futro i ostre pazury, które pomagają mu przetrwać w trudnych warunkach.</em></p>
+<img src="Honey_badger.jpg" alt="Ratel w images1" class="simple-img">
+<p>
+Więcej informacji: <a href="https://pl.wikipedia.org/wiki/Ratel" target="_blank">Wikipedia</a>
+</p>
+
+<h2 id="dieta">Dieta</h2>
+<p>Lubi <strong>miód, owady, małe ssaki i jaja ptaków</strong>. Potrafi nawet polować na zwierzęta większe od siebie.</p>
+<img src="Honey_badger_s.jpg" alt="Ratel w images2" class="simple-img">
+<p>
+Filmik o ratelu: <a href="https://youtu.be/cQ3QvMFe3b4?si=BhoW6TZjXZSGb-rZ" target="_blank">YouTube</a>
+</p>
+<ul>
+    <li>Miód</li>
+    <li>Owady</li>
+    <li>Małe ssaki</li>
+    <li>Jaja ptaków</li>
+</ul>
+
+<h2 id="ciekawostki">Ciekawostki</h2>
+<p>Ratel jest bardzo odważny i inteligentny. Potrafi używać narzędzi do zdobywania jedzenia.</p>
+<img src="Honey_badger_zoo.jpg" alt="Ratel w images3" class="simple-img">
+<p>
+Artykuł o ratelu: <a href="https://www.nationalgeographic.com/animals/mammals/facts/honey-badger" target="_blank">National Geographic</a>
+</p>
+<ol>
+    <li>Odporny na jad węży i pszczół</li>
+    <li>Potrafi polować na większe zwierzęta</li>
+    <li>Używa narzędzi</li>
+    <li>Znany z odwagi</li>
+</ol>
+<p id="data"></p>
+<button onclick="pokazDate()">Pokaż datę</button>
+
+
+<p id="suma"></p>
+<button onclick="pokazSume()">Sprawdź sumę</button>
+
+<script>
+    
+    function pokazDate() {
+        let teraz = new Date();
+        document.getElementById('data').innerHTML = "Bieżąca data: " + teraz.toLocaleString();
+    }
+
+   
+    window.onload = function() {
+        pokazDate();
+    };
+
+    
+    function liczSuma(a, b) {
+        let suma = a + b;
+        if (suma > 10) {
+            return "Suma większa niż 10: " + suma;
+        } else {
+            return "Suma mniejsza lub równa 10: " + suma;
+        }
+    }
+
+    function pokazSume() {
+        let wynik = liczSuma(7, 5);  
+        document.getElementById('suma').innerHTML = wynik;
+    }
+</script>
+
+
+
+</body>
+</html>
